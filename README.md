@@ -18,7 +18,7 @@ Key behaviors:
 Open PowerShell and change to the project folder, then build both translation units so the linker can see `Graph` implementations:
 
 ```powershell
-cd \final-project-Andresc06-main
+cd 'Data-Structure-Project-main'
 g++ -std=c++17 main.cpp graph.cpp -o graph_test.exe
 ```
 
@@ -87,7 +87,7 @@ Make sure the compiler (`g++`) is in your PATH.
 1. Open PowerShell and change to the project folder:
 
 ```powershell
-cd "C:\Users\Andres\OneDrive - g.austincc.edu\Documents\ACC\IV\Programming Fundamentals III\final-project-Andresc06-main"
+cd "\Data-Structure-Project-main"
 ```
 
 2. Build (single command):
